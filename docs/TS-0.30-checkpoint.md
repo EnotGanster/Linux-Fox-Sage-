@@ -1,0 +1,6 @@
+# LFS-TS-030-COMPANION — 20.12.2026
+Separate experimental companion 0.30.0 Alpha; base product remains 1.6.0 Alpha4 / TS22, whose full ZIP is not accessible for programmatic editing. Previous TS23 archive SHA256 verified. New archive: Linux_Fox_Sage_TS_0.30.0_Alpha_Companion.zip; SHA256 8d1529bf9fcca71ff60e642a9ef8f4385bf3af1c661e44c712e93fcb22314987.
+
+Implemented: restricted local legacy Aurorae and Kvantum theme import with integrity checks, standalone animated launcher Dock, Dolphin folder shortcuts, native KDE settings launchers and read-only screen inventory, dependency diagnostics and package checksum manifest, four original local wallpapers, quarantine/restore of unchanged owned resources, unified Tk GUI. No automatic theme application, native panel replacement, full Finder redesign, screen reconfiguration, package installation, live KDE rollback, or wallpaper autostart. Main unchanged.
+
+Tests: 29 unit tests (10 previous + 19 new), unprivileged GUI smoke Xvfb, actual isolated filesystem import/quarantine/restore, Python compileall, Bash syntax, ZIP integrity. KDE calls mocked; real KDE, prior 199 base tests, ISO, USB and native packages not tested. Full source delivered separately in ZIP; this branch records the checkpoint only. Next: acquire complete Alpha4 tree, integrate and test KDE 6 offline in VM.

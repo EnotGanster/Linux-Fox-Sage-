@@ -1,0 +1,75 @@
+{
+  "version": "0.19.0-alpha",
+  "sources": {
+    "sumac": {
+      "repo": "doncsugar/sumac-theme",
+      "commit": "2a7641866350a4ced2c96d8e8549584daf446051"
+    },
+    "whitesur": {
+      "repo": "vinceliuice/WhiteSur-kde",
+      "commit": "cf4df59ce91004f7ea39358b1b8ff917d5c329f7"
+    },
+    "tahoe": {
+      "repo": "vinceliuice/MacTahoe-kde",
+      "commit": "cbf6a1f71b591d143184855d62f6272ce533e7c3"
+    }
+  },
+  "profiles": [
+    {
+      "id": "sumac-day",
+      "title": "Sumac — Светлая",
+      "source": "sumac",
+      "style": "plasma-styles/sumac-day-plasma",
+      "color": "color-schemes/summaculate/SummaculateDay.colors"
+    },
+    {
+      "id": "big-sur-light",
+      "title": "Big Sur — Светлая",
+      "source": "whitesur",
+      "style": "plasma/desktoptheme/WhiteSur",
+      "color": "color-schemes/WhiteSur.colors"
+    },
+    {
+      "id": "liquid-light",
+      "title": "WhiteSur Liquid — Светлая",
+      "source": "whitesur",
+      "style": "plasma/desktoptheme/WhiteSurLiquid",
+      "color": "color-schemes/WhiteSurLiquid.colors"
+    },
+    {
+      "id": "tahoe-light",
+      "title": "Tahoe — Светлая",
+      "source": "tahoe",
+      "style": "plasma/desktoptheme/MacTahoe-Light",
+      "color": "color-schemes/MacTahoeLight.colors"
+    },
+    {
+      "id": "sumac-night",
+      "title": "Sumac — Тёмная",
+      "source": "sumac",
+      "style": "plasma-styles/sumac-night-plasma",
+      "color": "color-schemes/summaculate/SummaculateNight.colors"
+    },
+    {
+      "id": "big-sur-dark",
+      "title": "Big Sur — Тёмная",
+      "source": "whitesur",
+      "style": "plasma/desktoptheme/WhiteSur-dark",
+      "color": "color-schemes/WhiteSurDark.colors"
+    },
+    {
+      "id": "liquid-dark",
+      "title": "WhiteSur Liquid — Тёмная",
+      "source": "whitesur",
+      "style": "plasma/desktoptheme/WhiteSurLiquid-dark",
+      "color": "color-schemes/WhiteSurLiquidDark.colors"
+    },
+    {
+      "id": "tahoe-dark",
+      "title": "Tahoe — Тёмная",
+      "source": "tahoe",
+      "style": "plasma/desktoptheme/MacTahoe-Dark",
+      "color": "color-schemes/MacTahoeDark.colors"
+    }
+  ]
+}

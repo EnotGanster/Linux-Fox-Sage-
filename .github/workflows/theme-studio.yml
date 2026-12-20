@@ -1,0 +1,23 @@
+name: Theme Studio checks
+on:
+  push:
+    branches:
+      - 'theme-studio/**'
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m compileall -q theme_studio
+      - run: python -m unittest discover -s theme_studio -v
+      - run: python theme_studio/engine.py list

@@ -1,0 +1,9 @@
+# FSST — Unified Recovery Alpha 2
+2026-12-21. FSST-UNIFIED-RECOVERY-ALPHA-02. Alpha1 source SHA verified.
+Reimplemented documented hardening: descriptor-based local copy, regular-file and link checks, atomic renameat2 no-clobber publication, fsync, disjoint paths, optional HMAC with separate key, bounded signed update metadata and prefix collision checks, transaction lock/journal validation, 30-day signed APT metadata validity, release-check exit 3, journal-inspect, CLI root guard fix, reproducible DEB timestamps. New stable readiness button. No lost source code claimed recovered.
+Debian 13: 120 base + 104 legacy + 103 next + 14 intake = 341 PASS, 0 FAIL, 1 SKIP (legacy Qt). 26 new tests including real SIGKILL. Two fixture/version adaptations. Compileall and shell syntax pass. DEB built twice identically; extracted source entrypoint and main/recovery Tk Xvfb smoke as nobody HOME=/nonexistent pass (Fontconfig cache warnings). No live package install, real KDE Neon, physical USB, ISO boot or live rollback. All 12 gates remain closed. Source and transaction data formats remain separate.
+Artifacts delivered locally (not committed here):
+- Fox_Sage_System_Transformer_ST_1.0_Unified_Recovery_Alpha2_Source.zip SHA256 4c7a029d5f6da8c196b51182ff26d348e9e88e6cb70d0551aef4af8ffb2f1cf7
+- fox-sage-system-transformer_1.0.0~unifiedalpha2_all.deb SHA256 3447a9639c7a806ba2a184a128e4378df612a36699b873d9959ab6a44356227b
+- FSST_Tech_Journal_v2.6_Unified_Recovery_Alpha2.md SHA256 0991f2c62255da2ee453292051846a6dd40a2186542b2df60eec0c2c4b385944
+Next Alpha3: integrity scanner, runtime Test Center, mandatory authenticated snapshot policy where requested, transaction integration, CI and clean VM acceptance. Main unchanged. No Stable release.

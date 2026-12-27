@@ -1,0 +1,21 @@
+name: Publish Fox Sage 2.0 Alpha 13
+on:
+  push:
+    branches: [fsst-alpha13-deb]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: bash assemble.sh
+      - name: Publish verified DEB
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create fsst-v2.0.0-alpha13 FoxSage13.deb SHA256SUMS --prerelease --target "$GITHUB_SHA" --title "Fox Sage System Transformer 2.0 Alpha 13" --notes "Экспериментальный установщик DEB для Linux. Проверка после загрузки обоих файлов — sha256sum -c SHA256SUMS."
+          gh release download fsst-v2.0.0-alpha13 -p FoxSage13.deb -D check
+          cmp FoxSage13.deb check/FoxSage13.deb
